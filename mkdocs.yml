@@ -1,0 +1,68 @@
+site_name: Gu World / Храм Неба
+site_description: Вики для игроков Gu World / Храм Неба — Гу, аппертура, пути Дао, скорби, секты, земля и все системы игры простыми словами.
+# Если имя организации будет другим — замени адрес ниже на https://<организация>.github.io/
+site_url: https://gu-world.github.io/
+repo_url: https://github.com/gu-world/gu-world.github.io
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ru
+  palette:
+    # Светлая тема по умолчанию, тёмная — по системе, с переключателем в шапке
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - abbr
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+nav:
+  - Главная: index.md
+  - Главные понятия лора: lore.md
+  - Как устроена игра по шагам: guide.md
+  - Советы новичку: tips.md
+  - Частые вопросы: faq.md
